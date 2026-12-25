@@ -1,9 +1,23 @@
 ### Hi, I'm Naufal Andya Faiz
 
-AI & Systems Engineer based in Jakarta, Indonesia.  
-Building distributed backends, LLM serving & evaluation tooling, financial state verifiers, and runtime isolation systems.
+Backend & AI Systems Engineer based in Jakarta, Indonesia.  
+Building distributed storage and consensus systems, fault-tolerant backend infrastructure, LLM serving & evaluation tooling, and runtime isolation controls.
 
 [andya.id](https://andya.id/) · [LinkedIn](https://www.linkedin.com/in/naufalandyafaiz/) · [Email](mailto:andyadfaiz@gmail.com)
+
+---
+
+### Distributed Systems & Storage
+
+- [**raft-kv-jepsen**](https://github.com/naufalandya/raft-kv-jepsen) — Raft consensus replicated KV store with ReadIndex linearizable reads, log snapshots, deterministic network-partition chaos injection, and a linearizability history verifier.
+- [**lsm-storage-engine**](https://github.com/naufalandya/lsm-storage-engine) — Crash-safe on-disk LSM-Tree KV engine with CRC32 WAL torn-write recovery, immutable SSTables, Bloom filters (`99.1%` missing-key disk skip), leveled compaction, and MVCC snapshots.
+- [**crdt-sync-engine**](https://github.com/naufalandya/crdt-sync-engine) — Delta-state CRDT replication (`GCounter`, `PNCounter`, add-wins `ORSet`, HLC `LwwRegister`, `MvRegister`) with Merkle anti-entropy gossip (`92.9%` wire reduction across 5 WAN regions).
+- [**retry-storm-breaker**](https://github.com/naufalandya/retry-storm-breaker) — Metastable retry-storm defense combining Gradient2 adaptive concurrency limits, SRE retry budgets, tail-at-scale hedged requests, and CoDel priority load shedding.
+- [**saga-outbox-orchestrator**](https://github.com/naufalandya/saga-outbox-orchestrator) — Transactional outbox relay with idempotent consumer inbox, durable reverse-compensating saga engine, and Kleppmann fencing-token lease coordinator.
+- [**consistent-hash-sharder**](https://github.com/naufalandya/consistent-hash-sharder) — Google Bounded-Load consistent hashing (`1.25x` hot-key cap under Zipfian skew), Rendezvous (HRW) routing, and a zero-downtime dual-write live shard rebalancer.
+- [**ledger-guard**](https://github.com/naufalandya/ledger-guard) — Deterministic double-entry financial invariant verifier (zero floating-point math), idempotency/replay gate, and Ed25519-signed dry-run diff service for automated workflows.
+- [**kartika-nexus**](https://github.com/naufalandya/kartika-nexus) — High-throughput telemetry ingestor, ClickHouse/DuckDB analytics, and Kuzu graph correlation console.
+- [**aether-federated-grid-intelligence**](https://github.com/naufalandya/aether-federated-grid-intelligence) — Multi-protocol energy telemetry normalizer (Modbus RTU, DLMS/COSEM, MQTT) and Qdrant vector anomaly engine.
 
 ---
 
@@ -21,13 +35,3 @@ Building distributed backends, LLM serving & evaluation tooling, financial state
 - [**inference-cache-shield**](https://github.com/naufalandya/inference-cache-shield) — Per-tenant isolated semantic cache proxy, KV-cache timing side-channel audit tool, and serving-path latency/cost profiler.
 - [**id-privacy-vault**](https://github.com/naufalandya/id-privacy-vault) — Reversible Indonesian PII tokenization (NIK, NPWP, MSISDN, street addresses, bank accounts) with AES-256-GCM vaulting and hash-chained audit logs.
 - [**dataset-poison-sentinel**](https://github.com/naufalandya/dataset-poison-sentinel) — Pre-training scanner for SFT/DPO JSONL datasets catching invisible Unicode/BiDi triggers, rare backdoors, preference flips, and SVD outliers.
-
----
-
-### Distributed Systems
-
-- [**ledger-guard**](https://github.com/naufalandya/ledger-guard) — Deterministic double-entry financial invariant verifier (zero floating-point math), idempotency/replay gate, and Ed25519-signed dry-run diff service for AI agents.
-- [**kartika-nexus**](https://github.com/naufalandya/kartika-nexus) — Telemetry ingestor, ClickHouse/DuckDB analytics, and Kuzu graph correlation console.
-- [**aether-federated-grid-intelligence**](https://github.com/naufalandya/aether-federated-grid-intelligence) — Multi-protocol energy telemetry normalizer (Modbus RTU, DLMS/COSEM, MQTT) and Qdrant vector anomaly engine.
-- [**cv-image-processor-service**](https://github.com/naufalandya/cv-image-processor-service) — Inference microservice serving specialized YOLOv8 domain detectors with CLIP zero-shot fallback.
-- [**gym-kiosk-platform**](https://github.com/naufalandya/gym-kiosk-platform) — Multi-branch operations backend, role-based web admin console, and Android attendance kiosk.
