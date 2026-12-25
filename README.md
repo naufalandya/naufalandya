@@ -1,54 +1,35 @@
-### Naufal Andya Faiz
+### Hi, I'm Naufal Andya Faiz
 
-**AI Model Security, Distributed Backend & Applied ML Systems Engineer** · Jakarta, Indonesia
+Backend & AI Systems Engineer based in Jakarta, Indonesia.  
+I work mostly in **Python**, **Go**, and **Rust** — building backend services, ML inference infrastructure, data pipelines, and tooling around model reliability and runtime safety.
 
-I design and build end-to-end **AI model security controls**, **high-throughput backend systems**, and **applied machine learning infrastructure** in **Python**, **Go**, and **Rust** — covering the full model lifecycle from training-corpus forensics and cryptographic weight attestation to multilingual adversarial evaluation, Indonesian PII tokenization, multi-tenant inference cache isolation, and low-latency runtime guardrails.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-naufalandya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naufalandya/)
-[![Email](https://img.shields.io/badge/Email-andyadfaiz%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=white)](mailto:andyadfaiz@gmail.com)
+[andya.id](https://andya.id/) · [LinkedIn](https://www.linkedin.com/in/naufalandyafaiz/) · [Email](mailto:andyadfaiz@gmail.com)
 
 ---
 
-### Modular AI Model Security Architecture
+### AI & ML Systems
 
-Six Clean-Architecture, independently tested open-source repositories (`141` automated `pytest` tests total, AST-verified zero-I/O domain layers, reproducible local & live Ollama benchmarks, and drop-in CI/Kubernetes/Gateway integrations):
-
-```mermaid
-flowchart LR
-    D["1. Training Data<br/>dataset-poison-sentinel"] --> W["2. Model Weights<br/>weights-attestation-gate"]
-    W --> R["3. Pre-Release Eval<br/>llm-redteam-bench"]
-    R --> P["4. Privacy Boundary<br/>id-privacy-vault"]
-    P --> C["5. Serving Cache<br/>inference-cache-shield"]
-    C --> G["6. Runtime Gateway<br/>llm-security-proxy"]
-```
-
-| # | Repository | Security Problem Solved | Verified Evidence & Production Integrations |
-| :-: | :--- | :--- | :--- |
-| 1 | [**`dataset-poison-sentinel`**](https://github.com/naufalandya/dataset-poison-sentinel) | Stealthy SFT/DPO fine-tuning poisoning (Unicode Tag-Block/BiDi triggers, sleeper n-grams, flipped safety pairs, spectral clusters) | **21/21 tests** · `100%` F1 / `0%` FPR on 400-row bilingual benchmark · Ed25519 Dataset-BOM + Hugging Face/Axolotl pre-training gate |
-| 2 | [**`weights-attestation-gate`**](https://github.com/naufalandya/weights-attestation-gate) | Container scanners miss Pickle `STACK_GLOBAL` RCE, ONNX `PyOp`/path traversal, LoRA rank-1 backdoors & localized INT8 tampering | **27/27 tests** · Pure-Python disassembler/protobuf scanner, LoRA spectral norm (`224.67` vs `0.21`), Ed25519 Merkle root + K8s `initContainer` & CI gate |
-| 3 | [**`llm-redteam-bench`**](https://github.com/naufalandya/llm-redteam-bench) | English-only safety evals miss bilingual (`id`/`id-en`) jailbreaks, tool-call hijacking & silent safety drift when downsizing models | **24/24 tests** · **Live Ollama (`qwen2.5:7b` vs `llama3.2:3b`)** caught `+20%` `id`/`id-en` regression & `100%` tool-hijack despite `-50%` English ASR · McNemar gate + YAML rule synthesis |
-| 4 | [**`id-privacy-vault`**](https://github.com/naufalandya/id-privacy-vault) | Regex-only PII scrubbers break multi-turn LLM coherence, corrupt 16-digit IDs, and leak raw PII into retention logs | **29/29 tests** · **232-case benchmark** (`152` TP / `0` FP + `80/80` hard negatives), Kemendagri NIK `+40` DOB, AES-256-GCM vault (`2,610 docs/s`), Ed25519 WORM ledger + LiteLLM middleware |
-| 5 | [**`inference-cache-shield`**](https://github.com/naufalandya/inference-cache-shield) | Shared semantic & prefix KV caches cut GPU cost 60–80% but expose cross-tenant leakage, collision poisoning & timing side-channels | **27/27 tests** · QR-orthogonal subspaces, KV timing Welch's t-test (`ROC-AUC 1.00 -> 0.49`), 3 tiered profiles (`$0.42–$0.89/1M tok`) + Kong/NGINX/LiteLLM header routing |
-| 6 | [**`llm-security-proxy`**](https://github.com/naufalandya/llm-security-proxy) | Unified runtime enforcement, telemetry export & executive release sign-off before mounting models into production | **13/13 tests** · `1,215 req/s` (`p95 = 0.28 ms`), live Ollama BEFORE/AFTER (`bge-m3` + `llama3.2:3b`), SIEM `CEF`/`ECS` export, GPU BOM & 5-gate release certificate |
+- [**bilingual-procurement-intelligence**](https://github.com/naufalandya/bilingual-procurement-intelligence) — Indonesian/English procurement price-matching across Python (FastAPI), Go (Fiber), and Rust (Actix-web), using a fine-tuned `bge-m3` model, Qdrant, and Cloud API vs. vLLM GPU cost benchmarks.
+- [**llm-security-proxy**](https://github.com/naufalandya/llm-security-proxy) — Async LLM gateway combining deterministic + `bge-m3` semantic guardrails, checkpoint scanning, and structured SIEM (`CEF`/`ECS`) logging (`p95 < 1 ms` on rule path).
+- [**llm-redteam-bench**](https://github.com/naufalandya/llm-redteam-bench) — Bilingual (EN/ID/code-switched) prompt-injection, tool-hijacking, and model safety-drift harness tested against local Ollama models (`qwen2.5:7b` vs `llama3.2:3b`).
+- [**weights-attestation-gate**](https://github.com/naufalandya/weights-attestation-gate) — Zero-execution scanner for Pickle bytecode, SafeTensors headers, ONNX graphs, LoRA weight anomalies, and Ed25519 artifact manifests.
+- [**inference-cache-shield**](https://github.com/naufalandya/inference-cache-shield) — Per-tenant isolated semantic cache proxy, KV-cache timing side-channel audit tool, and serving-path latency/cost profiler.
+- [**id-privacy-vault**](https://github.com/naufalandya/id-privacy-vault) — Reversible Indonesian PII tokenization (NIK, NPWP, MSISDN, street addresses, bank accounts) with AES-256-GCM vaulting and hash-chained audit logs.
+- [**dataset-poison-sentinel**](https://github.com/naufalandya/dataset-poison-sentinel) — Pre-training scanner for SFT/DPO JSONL datasets catching invisible Unicode/BiDi smuggling, rare backdoor triggers, preference flips, and SVD outliers.
+- [**cv-image-processor-service**](https://github.com/naufalandya/cv-image-processor-service) — PyTorch inference microservice serving specialized YOLOv8 domain models with CLIP zero-shot fallback.
 
 ---
 
-### Applied ML, Cyber Telemetry & Distributed Systems
+### Backend & Distributed Systems
 
-| Repository | Domain | Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| [**`bilingual-procurement-intelligence`**](https://github.com/naufalandya/bilingual-procurement-intelligence) | Applied ML & GPU Economics | Python, Go, Rust, Qdrant, `bge-m3` | Multi-engine (FastAPI / Fiber / Actix-web) bilingual price-matching with exact `Decimal` math, zero-silent-guess veto, and Cloud API vs. vLLM GPU BOM benchmarks. |
-| [**`kartika-nexus`**](https://github.com/naufalandya/kartika-nexus) | Cyber Telemetry & Graph | Rust, Python, ClickHouse, Kuzu, Qdrant | Air-gap-ready Rust telemetry sensor, OLAP log analytics, property-graph threat correlation, and tactical triage console. |
-| [**`aether-federated-grid-intelligence`**](https://github.com/naufalandya/aether-federated-grid-intelligence) | Telemetry & Vector Anomaly | Go, Qdrant, PostgreSQL, React | Multi-protocol electrical grid normalizer (Modbus RTU, DLMS/COSEM, MQTT) with 64-D vector anomaly detection. |
-| [**`cv-image-processor-service`**](https://github.com/naufalandya/cv-image-processor-service) | Computer Vision Inference | Python, PyTorch, YOLOv8, CLIP, FastAPI | Multi-model CV microservice orchestrating 10 specialized YOLOv8 domain detectors with Hugging Face CLIP zero-shot fallback. |
-| [**`btn-hackathon-2026`**](https://github.com/naufalandya/btn-hackathon-2026) | Residential Digital Twin | TypeScript, Node.js, React | As-built digital twin, behavioral occupancy telemetry simulator, PUIL/SNI compliance validators, and `450` automated tests. |
-| [**`gym-kiosk-platform`**](https://github.com/naufalandya/gym-kiosk-platform) | Multi-Branch Operations | Go, PostgreSQL, React, Kotlin | Multi-branch operations API, role-based web admin console, financial approval workflows, and Android biometric kiosk POC. |
+- [**kartika-nexus**](https://github.com/naufalandya/kartika-nexus) — Rust telemetry ingestor, ClickHouse/DuckDB analytics, and Kuzu graph correlation backend with a React operations UI.
+- [**aether-federated-grid-intelligence**](https://github.com/naufalandya/aether-federated-grid-intelligence) — Multi-protocol energy telemetry normalizer (Modbus RTU, DLMS/COSEM, MQTT) and Qdrant vector anomaly engine in Go.
+- [**gym-kiosk-platform**](https://github.com/naufalandya/gym-kiosk-platform) — Multi-branch operations backend in Go, React/TypeScript admin console, and Android Kotlin attendance kiosk.
+- [**btn-hackathon-2026**](https://github.com/naufalandya/btn-hackathon-2026) — As-built residential digital twin, occupancy simulator, and electrical/plumbing compliance validator in TypeScript.
+- [**atlas-pusaka-raya**](https://github.com/naufalandya/atlas-pusaka-raya) — 38-province cultural heritage geospatial explorer built with FastAPI and React.
 
 ---
 
-### Technical Stack
+### Stack
 
-- **AI & Model Security:** Pickle/SafeTensors/ONNX Auditing, LoRA & Quantization Integrity, Multilingual LLM Red-Teaming, Semantic/KV-Cache Isolation, SFT/DPO Poisoning Forensics, Reversible PII Tokenization, SIEM (`CEF` / `ECS`)
-- **Languages:** Python (`asyncio`, FastAPI, NumPy, PyTorch), Go, Rust, TypeScript, SQL
-- **ML & Data Infrastructure:** Hugging Face Transformers, SafeTensors, Ollama, Qdrant, `bge-m3`, YOLOv8, PostgreSQL, Redis, ClickHouse, DuckDB
-- **Cryptography & Ops:** Ed25519, AES-256-GCM, HKDF/HMAC-SHA256, Merkle Proofs, Docker, Kubernetes, Linux, GitHub Actions
+`Python` · `Go` · `Rust` · `TypeScript` · `FastAPI` · `PyTorch` · `Ollama` · `PostgreSQL` · `Redis` · `Qdrant` · `ClickHouse` · `Docker` · `Linux`
