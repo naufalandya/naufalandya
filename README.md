@@ -1,6 +1,6 @@
 ### Hi, I'm Naufal Andya Faiz
 
-Backend & AI Systems Engineer based in Jakarta, Indonesia.  
+AI & Systems Engineer based in Jakarta, Indonesia.  
 Building distributed backends, LLM serving & evaluation tooling, financial state verifiers, and runtime isolation systems.
 
 [andya.id](https://andya.id/) · [LinkedIn](https://www.linkedin.com/in/naufalandyafaiz/) · [Email](mailto:andyadfaiz@gmail.com)
