@@ -24,7 +24,7 @@ Building distributed backends, LLM serving & evaluation tooling, financial state
 
 ---
 
-### Backend & Distributed Systems
+### Distributed Systems
 
 - [**ledger-guard**](https://github.com/naufalandya/ledger-guard) — Deterministic double-entry financial invariant verifier (zero floating-point math), idempotency/replay gate, and Ed25519-signed dry-run diff service for AI agents.
 - [**kartika-nexus**](https://github.com/naufalandya/kartika-nexus) — Telemetry ingestor, ClickHouse/DuckDB analytics, and Kuzu graph correlation console.
