@@ -9,6 +9,7 @@ Building LLM serving & evaluation tooling, runtime isolation controls, distribut
 
 ### AI Infrastructure & Tooling
 
+- [**tokenforge-maas**](https://github.com/naufalandya/tokenforge-maas) — Unified Sovereign MaaS & TaaS control plane combining multi-tenant OpenAI-compatible serving, 5-gate model admission, Indonesian PII reversible vaulting, live token FinOps, Audio/STT waveform redaction, MCP agent taint firewall, and an 8-view operations console.
 - [**llm-shadow-router**](https://github.com/naufalandya/llm-shadow-router) — Zero-latency OpenAI-compatible shadow-replay proxy for measuring JSON schema drift, semantic agreement, and migration savings before moving traffic to smaller or self-hosted models.
 - [**mcp-taint-proxy**](https://github.com/naufalandya/mcp-taint-proxy) — Transparent MCP JSON-RPC `stdio`/HTTP proxy with dynamic session taint tracking, capability policies, and human approval gates against cross-tool data exfiltration.
 - [**model-jail**](https://github.com/naufalandya/model-jail) — Zero-egress runtime sandbox and Linux Classic BPF (`seccomp-bpf`) bytecode compiler for executing untrusted `trust_remote_code` model scripts, with OCI `seccomp.json` export.
