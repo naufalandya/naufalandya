@@ -9,6 +9,8 @@ Building LLM serving & evaluation tooling, runtime isolation controls, distribut
 
 ### AI Infrastructure & Tooling
 
+- [**docdisarm**](https://github.com/naufalandya/docdisarm) — Deterministic Content Disarm & Reconstruction (AI-CDR) stripping hidden prompt-injection channels (invisible PDF layers, white/micro text, OOXML hidden sheets/notes, binary PNG/JPEG/WebP metadata & polyglots, SVG, EML, Jupyter notebooks, and Unicode stego) before RAG or Vision-LLM ingestion, with SARIF 2.1.0 output and ASGI upload middleware.
+- [**tokdiff**](https://github.com/naufalandya/tokdiff) — Tokenizer differential fuzzer, streaming zero-VRAM GGUF/Ollama vocabulary auditor, and automated guardrail hardening compiler catching Unicode NFKC/homoglyph desyncs, ChatML/Llama-3/DeepSeek control-token smuggling, and context-truncation bypasses.
 - [**tokenforge-maas**](https://github.com/naufalandya/tokenforge-maas) — Unified Sovereign MaaS & TaaS control plane combining multi-tenant OpenAI-compatible serving, 5-gate model admission, Indonesian PII reversible vaulting, live token FinOps, Audio/STT waveform redaction, MCP agent taint firewall, and an 8-view operations console.
 - [**llm-shadow-router**](https://github.com/naufalandya/llm-shadow-router) — Zero-latency OpenAI-compatible shadow-replay proxy for measuring JSON schema drift, semantic agreement, and migration savings before moving traffic to smaller or self-hosted models.
 - [**mcp-taint-proxy**](https://github.com/naufalandya/mcp-taint-proxy) — Transparent MCP JSON-RPC `stdio`/HTTP proxy with dynamic session taint tracking, capability policies, and human approval gates against cross-tool data exfiltration.
